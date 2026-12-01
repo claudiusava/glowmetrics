@@ -19,7 +19,7 @@ python -m unittest discover -s ranking -v           # pruebas (no usan red)
 ```
 
 **Programación:** GitHub Action `.github/workflows/ranking-mensual.yml`, el
-**día 1 de cada mes a las 06:00 UTC**. Instala Chromium, lanza el proceso y
+**día 1 de cada mes a las 00:07 UTC (01:07 o 02:07 en España)**, de madrugada: GitHub puede retrasar las tareas programadas varias horas y así por la mañana ya está publicado. Instala Chromium, lanza el proceso y
 guarda los datos en `ranking/data/` con un commit. También se puede lanzar a
 mano (pestaña Actions > Run workflow; casilla "completo" para leer todos los
 centros). Si falla, GitHub envía un aviso por correo.

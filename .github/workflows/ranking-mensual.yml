@@ -7,7 +7,7 @@ name: Ranking mensual de reseñas SinVello!
 
 on:
   schedule:
-    - cron: "0 6 1 * *" # día 1 de cada mes, 06:00 UTC (07:00 o 08:00 en España)
+    - cron: "7 0 1 * *" # día 1 de cada mes, 00:07 UTC (01:07 o 02:07 en España): de madrugada, para que por la mañana ya esté publicado. Minuto 7 y no 00 porque GitHub retrasa más las tareas a en punto
   workflow_dispatch:
     inputs:
       completo:
