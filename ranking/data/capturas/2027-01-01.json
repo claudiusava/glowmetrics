@@ -1,0 +1,535 @@
+{
+  "fecha": "2027-01-01",
+  "capturado_en": "2027-01-01T06:40:06+00:00",
+  "modo": "candidatos",
+  "centros_leidos": 80,
+  "centros_consultados": 84,
+  "centros_total": 206,
+  "publicado": true,
+  "desde": "2026-12-01",
+  "centros_desactualizados": [],
+  "ranking": [
+    {
+      "puesto": 1,
+      "nombre": "Málaga - Teatinos",
+      "slug": "malaga-teatinos",
+      "reseñas": 2087,
+      "nota": 4.9,
+      "es_nuestro": false,
+      "puesto_anterior": 1,
+      "reseñas_anterior": 2064
+    },
+    {
+      "puesto": 2,
+      "nombre": "Palma - Son Dameto",
+      "slug": "islas-baleares-palma-de-mallorca-son-dameto",
+      "reseñas": 1957,
+      "nota": 4.9,
+      "es_nuestro": false,
+      "puesto_anterior": 2,
+      "reseñas_anterior": 1930
+    },
+    {
+      "puesto": 3,
+      "nombre": "Córdoba - República Argentina",
+      "slug": "cordoba-republica-argentina",
+      "reseñas": 1774,
+      "nota": 5.0,
+      "es_nuestro": false,
+      "puesto_anterior": 3,
+      "reseñas_anterior": 1749
+    },
+    {
+      "puesto": 4,
+      "nombre": "Granada - Gran Capitán",
+      "slug": "granada-granada-gran-capitan",
+      "reseñas": 1382,
+      "nota": 5.0,
+      "es_nuestro": false,
+      "puesto_anterior": 4,
+      "reseñas_anterior": 1357
+    },
+    {
+      "puesto": 5,
+      "nombre": "Huelva",
+      "slug": "huelva-huelva-centro",
+      "reseñas": 1266,
+      "nota": 5.0,
+      "es_nuestro": false,
+      "puesto_anterior": 5,
+      "reseñas_anterior": 1235
+    },
+    {
+      "puesto": 6,
+      "nombre": "Palencia",
+      "slug": "palencia-palencia",
+      "reseñas": 1172,
+      "nota": 4.9,
+      "es_nuestro": false,
+      "puesto_anterior": 8,
+      "reseñas_anterior": 1139
+    },
+    {
+      "puesto": 7,
+      "nombre": "Barcelona - Gràcia",
+      "slug": "barcelona-gracia",
+      "reseñas": 1161,
+      "nota": 4.9,
+      "es_nuestro": false,
+      "puesto_anterior": 6,
+      "reseñas_anterior": 1159
+    },
+    {
+      "puesto": 8,
+      "nombre": "Sevilla - Pino Montano",
+      "slug": "sevilla-pino-montano",
+      "reseñas": 1156,
+      "nota": 4.9,
+      "es_nuestro": false,
+      "puesto_anterior": 7,
+      "reseñas_anterior": 1147
+    },
+    {
+      "puesto": 9,
+      "nombre": "Palma - Plaza España",
+      "slug": "islas-baleares-palma-de-mallorca-plaza-espana",
+      "reseñas": 1146,
+      "nota": 4.9,
+      "es_nuestro": false,
+      "puesto_anterior": 9,
+      "reseñas_anterior": 1099
+    },
+    {
+      "puesto": 10,
+      "nombre": "Sevilla - Nervión",
+      "slug": "sevilla-nervion",
+      "reseñas": 1100,
+      "nota": 4.9,
+      "es_nuestro": false,
+      "puesto_anterior": 10,
+      "reseñas_anterior": 1093
+    },
+    {
+      "puesto": 11,
+      "nombre": "Madrid - Hortaleza",
+      "slug": "madrid-hortaleza",
+      "reseñas": 1032,
+      "nota": 5.0,
+      "es_nuestro": false,
+      "puesto_anterior": 11,
+      "reseñas_anterior": 1007
+    },
+    {
+      "puesto": 12,
+      "nombre": "Granada - La Caleta",
+      "slug": "granada-granada-la-caleta",
+      "reseñas": 996,
+      "nota": 5.0,
+      "es_nuestro": false,
+      "puesto_anterior": 12,
+      "reseñas_anterior": 983
+    },
+    {
+      "puesto": 13,
+      "nombre": "Cádiz",
+      "slug": "cadiz-cadiz-centro",
+      "reseñas": 985,
+      "nota": 4.9,
+      "es_nuestro": false,
+      "puesto_anterior": 13,
+      "reseñas_anterior": 970
+    },
+    {
+      "puesto": 14,
+      "nombre": "El Viso del Alcor",
+      "slug": "sevilla-el-viso-del-alcor",
+      "reseñas": 967,
+      "nota": 5.0,
+      "es_nuestro": false,
+      "puesto_anterior": 15,
+      "reseñas_anterior": 945
+    },
+    {
+      "puesto": 15,
+      "nombre": "Alcalá de Guadaíra",
+      "slug": "sevilla-alcala-de-guadaira",
+      "reseñas": 952,
+      "nota": 5.0,
+      "es_nuestro": false,
+      "puesto_anterior": 16,
+      "reseñas_anterior": 942
+    },
+    {
+      "puesto": 16,
+      "nombre": "Alcorcón",
+      "slug": "madrid-alcorcon",
+      "reseñas": 952,
+      "nota": 5.0,
+      "es_nuestro": true,
+      "puesto_anterior": 17,
+      "reseñas_anterior": 938
+    },
+    {
+      "puesto": 17,
+      "nombre": "Parla - Centro",
+      "slug": "madrid-parla",
+      "reseñas": 949,
+      "nota": 5.0,
+      "es_nuestro": false,
+      "puesto_anterior": 14,
+      "reseñas_anterior": 946
+    },
+    {
+      "puesto": 18,
+      "nombre": "Córdoba - Zoco",
+      "slug": "cordoba-manolete",
+      "reseñas": 941,
+      "nota": 4.9,
+      "es_nuestro": false,
+      "puesto_anterior": 18,
+      "reseñas_anterior": 932
+    },
+    {
+      "puesto": 19,
+      "nombre": "Lucena",
+      "slug": "cordoba-lucena",
+      "reseñas": 934,
+      "nota": 4.9,
+      "es_nuestro": false,
+      "puesto_anterior": 19,
+      "reseñas_anterior": 928
+    },
+    {
+      "puesto": 20,
+      "nombre": "Las Palmas de Gran Canaria",
+      "slug": "las-palmas-las-palmas-de-gran-canaria",
+      "reseñas": 924,
+      "nota": 5.0,
+      "es_nuestro": false,
+      "puesto_anterior": 21,
+      "reseñas_anterior": 900
+    },
+    {
+      "puesto": 21,
+      "nombre": "San José de la Rinconada",
+      "slug": "sevilla-san-jose-de-la-rinconada",
+      "reseñas": 919,
+      "nota": 4.9,
+      "es_nuestro": false,
+      "puesto_anterior": 20,
+      "reseñas_anterior": 908
+    },
+    {
+      "puesto": 22,
+      "nombre": "Valladolid",
+      "slug": "valladolid-valladolid-centro",
+      "reseñas": 892,
+      "nota": 4.9,
+      "es_nuestro": false,
+      "puesto_anterior": 22,
+      "reseñas_anterior": 887
+    },
+    {
+      "puesto": 23,
+      "nombre": "Alicante - Centro",
+      "slug": "alicante-alicante-centro",
+      "reseñas": 880,
+      "nota": 4.9,
+      "es_nuestro": false,
+      "puesto_anterior": 24,
+      "reseñas_anterior": 865
+    },
+    {
+      "puesto": 24,
+      "nombre": "El Vendrell",
+      "slug": "tarragona-el-vendrell",
+      "reseñas": 870,
+      "nota": 4.9,
+      "es_nuestro": false,
+      "puesto_anterior": 23,
+      "reseñas_anterior": 867
+    },
+    {
+      "puesto": 25,
+      "nombre": "Sevilla - Sevilla Este",
+      "slug": "sevilla-sevilla-este",
+      "reseñas": 851,
+      "nota": 4.9,
+      "es_nuestro": false,
+      "puesto_anterior": 26,
+      "reseñas_anterior": 830
+    },
+    {
+      "puesto": 26,
+      "nombre": "Madrid - Goya",
+      "slug": "madrid-goya",
+      "reseñas": 841,
+      "nota": 4.8,
+      "es_nuestro": false,
+      "puesto_anterior": 25,
+      "reseñas_anterior": 841
+    },
+    {
+      "puesto": 27,
+      "nombre": "Motril",
+      "slug": "granada-motril",
+      "reseñas": 818,
+      "nota": 5.0,
+      "es_nuestro": false,
+      "puesto_anterior": 27,
+      "reseñas_anterior": 812
+    },
+    {
+      "puesto": 28,
+      "nombre": "Barcelona - El Clot",
+      "slug": "barcelona-el-clot",
+      "reseñas": 805,
+      "nota": 5.0,
+      "es_nuestro": false,
+      "puesto_anterior": 31,
+      "reseñas_anterior": 770
+    },
+    {
+      "puesto": 29,
+      "nombre": "Córdoba - La Viñuela",
+      "slug": "cordoba-vinuela",
+      "reseñas": 803,
+      "nota": 4.9,
+      "es_nuestro": false,
+      "puesto_anterior": 28,
+      "reseñas_anterior": 802
+    },
+    {
+      "puesto": 30,
+      "nombre": "Cartagena",
+      "slug": "murcia-cartagena",
+      "reseñas": 801,
+      "nota": 4.9,
+      "es_nuestro": false,
+      "puesto_anterior": 29,
+      "reseñas_anterior": 793
+    },
+    {
+      "puesto": 31,
+      "nombre": "Mataró",
+      "slug": "barcelona-mataro",
+      "reseñas": 795,
+      "nota": 4.9,
+      "es_nuestro": false,
+      "puesto_anterior": 30,
+      "reseñas_anterior": 792
+    },
+    {
+      "puesto": 32,
+      "nombre": "Cáceres",
+      "slug": "caceres-caceres",
+      "reseñas": 780,
+      "nota": 5.0,
+      "es_nuestro": false,
+      "puesto_anterior": 32,
+      "reseñas_anterior": 763
+    },
+    {
+      "puesto": 33,
+      "nombre": "Sevilla - Los Remedios",
+      "slug": "sevilla-los-remedios",
+      "reseñas": 779,
+      "nota": 4.9,
+      "es_nuestro": false,
+      "puesto_anterior": 33,
+      "reseñas_anterior": 756
+    },
+    {
+      "puesto": 34,
+      "nombre": "Montequinto",
+      "slug": "sevilla-montequinto",
+      "reseñas": 752,
+      "nota": 5.0,
+      "es_nuestro": false,
+      "puesto_anterior": 35,
+      "reseñas_anterior": 737
+    },
+    {
+      "puesto": 35,
+      "nombre": "Barcelona - Provença",
+      "slug": "barcelona-provenca",
+      "reseñas": 749,
+      "nota": 4.9,
+      "es_nuestro": false,
+      "puesto_anterior": 36,
+      "reseñas_anterior": 737
+    },
+    {
+      "puesto": 36,
+      "nombre": "San Sebastián",
+      "slug": "guipuzkoa-san-sebastian",
+      "reseñas": 747,
+      "nota": 4.6,
+      "es_nuestro": false,
+      "puesto_anterior": 34,
+      "reseñas_anterior": 750
+    },
+    {
+      "puesto": 37,
+      "nombre": "Toledo",
+      "slug": "toledo-toledo-centro",
+      "reseñas": 742,
+      "nota": 5.0,
+      "es_nuestro": false,
+      "puesto_anterior": 39,
+      "reseñas_anterior": 719
+    },
+    {
+      "puesto": 38,
+      "nombre": "Mairena del Aljarafe",
+      "slug": "sevilla-mairena-del-aljarafe",
+      "reseñas": 736,
+      "nota": 4.9,
+      "es_nuestro": false,
+      "puesto_anterior": 37,
+      "reseñas_anterior": 728
+    },
+    {
+      "puesto": 39,
+      "nombre": "Jaén",
+      "slug": "jaen-jaen-centro",
+      "reseñas": 725,
+      "nota": 4.9,
+      "es_nuestro": false,
+      "puesto_anterior": 38,
+      "reseñas_anterior": 724
+    },
+    {
+      "puesto": 40,
+      "nombre": "Andújar",
+      "slug": "jaen-andujar",
+      "reseñas": 718,
+      "nota": 4.9,
+      "es_nuestro": false,
+      "puesto_anterior": 40,
+      "reseñas_anterior": 718
+    },
+    {
+      "puesto": 41,
+      "nombre": "Boadilla del Monte",
+      "slug": "madrid-boadilla-del-monte",
+      "reseñas": 712,
+      "nota": 4.9,
+      "es_nuestro": false,
+      "puesto_anterior": 43,
+      "reseñas_anterior": 699
+    },
+    {
+      "puesto": 42,
+      "nombre": "Puente Genil",
+      "slug": "cordoba-puente-genil",
+      "reseñas": 711,
+      "nota": 4.9,
+      "es_nuestro": false,
+      "puesto_anterior": 41,
+      "reseñas_anterior": 710
+    },
+    {
+      "puesto": 43,
+      "nombre": "Santiago de Compostela",
+      "slug": "a-coruna-santiago-de-compostela",
+      "reseñas": 705,
+      "nota": 4.9,
+      "es_nuestro": false,
+      "puesto_anterior": 42,
+      "reseñas_anterior": 703
+    },
+    {
+      "puesto": 44,
+      "nombre": "Guadalajara",
+      "slug": "guadalajara-guadalajara-centro",
+      "reseñas": 687,
+      "nota": 4.9,
+      "es_nuestro": false,
+      "puesto_anterior": 44,
+      "reseñas_anterior": 675
+    },
+    {
+      "puesto": 45,
+      "nombre": "Logroño - Jesuitas",
+      "slug": "la-rioja-logrono",
+      "reseñas": 667,
+      "nota": 4.9,
+      "es_nuestro": false,
+      "puesto_anterior": 45,
+      "reseñas_anterior": 664
+    },
+    {
+      "puesto": 46,
+      "nombre": "Albacete - Menéndez Pidal",
+      "slug": "albacete-menendez-pidal",
+      "reseñas": 659,
+      "nota": 4.9,
+      "es_nuestro": false,
+      "puesto_anterior": null,
+      "reseñas_anterior": 543
+    },
+    {
+      "puesto": 47,
+      "nombre": "Barcelona - Sants",
+      "slug": "barcelona-sants",
+      "reseñas": 656,
+      "nota": 5.0,
+      "es_nuestro": false,
+      "puesto_anterior": 49,
+      "reseñas_anterior": 637
+    },
+    {
+      "puesto": 48,
+      "nombre": "Illescas",
+      "slug": "toledo-illescas",
+      "reseñas": 655,
+      "nota": 5.0,
+      "es_nuestro": false,
+      "puesto_anterior": 50,
+      "reseñas_anterior": 627
+    },
+    {
+      "puesto": 49,
+      "nombre": "Valencia - Cánovas",
+      "slug": "valencia-canovas",
+      "reseñas": 655,
+      "nota": 4.9,
+      "es_nuestro": false,
+      "puesto_anterior": 46,
+      "reseñas_anterior": 654
+    },
+    {
+      "puesto": 50,
+      "nombre": "Córdoba - Sierra",
+      "slug": "cordoba-sierra",
+      "reseñas": 651,
+      "nota": 4.9,
+      "es_nuestro": false,
+      "puesto_anterior": 47,
+      "reseñas_anterior": 650
+    }
+  ],
+  "incidencias": [
+    {
+      "slug": "albacete-albacete-centro",
+      "motivo": "la ficha no tiene enlace a Google Maps",
+      "accion": "sin dato, fuera del ranking"
+    },
+    {
+      "slug": "burgos-aranda-de-duero",
+      "motivo": "la ficha no tiene enlace a Google Maps",
+      "accion": "sin dato, fuera del ranking"
+    },
+    {
+      "slug": "madrid-villanueva-de-la-canada",
+      "motivo": "la ficha no tiene enlace a Google Maps",
+      "accion": "sin dato, fuera del ranking"
+    },
+    {
+      "slug": "pontevedra-pontevedra",
+      "motivo": "la ficha no tiene enlace a Google Maps",
+      "accion": "sin dato, fuera del ranking"
+    }
+  ]
+}
